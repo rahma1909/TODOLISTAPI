@@ -1,0 +1,6 @@
+@TODOLIST.API_HostAddress = http://localhost:5118
+
+GET {{TODOLIST.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
