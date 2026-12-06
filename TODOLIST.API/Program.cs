@@ -1,10 +1,12 @@
 
 namespace TODOLIST.API
 {
+    //follows top the bottom approach
     public class Program
     {
         public static void Main(string[] args)
         {
+            //dependancy of the project
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
@@ -14,11 +16,19 @@ namespace TODOLIST.API
             builder.Services.AddOpenApi();
 
             var app = builder.Build();
-
+            //=============================
+            //use the dependancy
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
+                //env
+                //the order
+                //1.if env is development in the program.cs then
+                //go to the properties folder to the launchsettings.json
+                //and choose the devenv which in appsettinges.dev
             {
+           //evey method here is a middleware
                 app.MapOpenApi();
+                //
             }
 
             app.UseHttpsRedirection();
