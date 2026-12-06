@@ -13,7 +13,9 @@ namespace TODOLIST.API
 
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-            builder.Services.AddOpenApi();
+
+            builder.Services.AddInfrastructure(builder.Configuration);
+             builder.Services.AddOpenApi();
 
             var app = builder.Build();
             //=============================
@@ -42,3 +44,7 @@ namespace TODOLIST.API
         }
     }
 }
+//git merging 2 branches 
+//when??
+//when i want to create or trying a new feature outside the master and after
+//trying it and if it correct i will merge 2 branches and update the master
