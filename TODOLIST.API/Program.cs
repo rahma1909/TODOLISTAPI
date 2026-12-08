@@ -1,4 +1,11 @@
 
+//how dotnet will pick the configartion of the correct file
+//1.locally run==> there is one file inside the folder (run by ide)
+//(launchsettings.json(propertises folder)) ==>profiles check folder
+//in production we use windows authantication rather than sqlserver //multi env 
+//qa person env , dev env ...etc
+//////////////appsettings.json
+
 namespace TODOLIST.API
 {
     //follows top the bottom approach
